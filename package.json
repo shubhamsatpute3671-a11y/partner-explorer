@@ -1,0 +1,19 @@
+{
+  "name": "partner-explorer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Partner Explorer full-stack dating platform: backend API, Next.js website, and Expo Android app.",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install && npm --prefix mobile install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:mobile": "npm --prefix mobile start",
+    "build:frontend": "npm --prefix frontend run build",
+    "start:backend": "npm --prefix backend start",
+    "lint": "npm --prefix frontend run lint --if-present",
+    "check": "npm --prefix backend run check --if-present && npm --prefix frontend run build"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
